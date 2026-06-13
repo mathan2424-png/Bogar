@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail | Bogar Siddha Peedam</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product-detail.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="floating-nav">
+            <div class="nav-card-content">
+                <div class="nav-left">
+                    <a href="./" class="logo">
+                        <img src="images/logo_final.png" alt="Bogar Siddha Peedam">
+                    </a>
+                </div>
+                <div class="nav-center">
+                    <ul class="nav-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about.html">About us</a></li>
+                        <li class="active"><a href="shop.html">Shop Collections</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <a href="index.html" style="color: var(--primary-color); font-size: 20px;"><i
+                            class="fas fa-shopping-cart"></i></a>
+                    <button class="nav-btn btn-login">Log In</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section">
+        <div class="container-premium">
+            <div class="product-hero-grid">
+                <!-- Left: Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <img src="images/Navapashanam_Murugan_High.png" alt="Product image" id="mainImg">
+                    </div>
+                    <div class="thumbnail-grid" id="thumbnailGrid"></div>
+                    <div class="thumb-dots" id="thumbDots"></div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="product-info-panel">
+                    <div class="category-tag" id="categoryTag">Sacred Statues</div>
+                    <h1 class="product-title-premium" id="productTitle">Navapasanam Lord Murugan Statue</h1>
+
+                    <div class="price-row">
+                        <span class="price-current" id="priceCurrent">&#8377;150,000.00</span>
+                        <span class="price-old" id="priceOld">&#8377;165,000.00</span>
+                        <span class="price-tax" id="priceTax">(Incl of all taxes)</span>
+                    </div>
+
+                    <p class="short-description-premium" id="shortDescription">
+                        A rare Navapasanam statue crafted using nine purified minerals. Each piece is consecrated with
+                        traditional rituals, intended for spiritual protection, healing presence, and temple grade
+                        reverence in your home or shrine.
+                    </p>
+
+                    <div class="qty-cart-row">
+                        <div class="qty-spinner">
+                            <button class="qty-btn minus">-</button>
+                            <input type="text" value="1" class="qty-input">
+                            <button class="qty-btn plus">+</button>
+                        </div>
+                        <button class="premium-btn btn-add-cart">Add To Cart</button>
+                        <button class="wishlist-btn" aria-label="Add to wishlist"><i class="far fa-heart"></i></button>
+                    </div>
+
+                    <div class="feature-strip" id="featureStrip"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Description -->
+    <section class="product-description">
+        <div class="container-premium">
+            <h2 class="section-title">Product Description</h2>
+            <p class="section-subtitle" id="descSubtitle">Detailed specifications for the Navapasanam Lord Murugan Statue</p>
+
+            <div class="description-table" id="descTable"></div>
+
+            <p class="desc-note" id="descNote">
+                Each statue is crafted in limited quantities. Variations in finish and tone are part of the authentic
+                handmade process.
+            </p>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer style="background-image: url(\"images/footer-bg.png\"); background-size: cover; background-position: center; position: relative;">
+    <div style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);"></div>
+    <div style="position: relative; z-index: 2;">
+        <!-- Floating Energy Points for Footer (Same as Navbar) -->
+        <!-- <div class="points_wrapper" style="opacity: 0.5;">
+            <i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i>
+            <i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i>
+            <i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i>
+            <i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i><i class="point"></i>
+        </div> -->
+        <div class="container">
+            <div class="footer-columns">
+                <!-- Col 1: Logo & About -->
+                <div class="footer-col">
+                    <a href="./" class="logo" style="display: block; margin-bottom: 25px;">
+                        <img src="images/logo_final.png" alt="Bogar Siddha Peedam" style="height: 100px;">
+                    </a>
+                    <p>Bogar Siddha Peedam is dedicated to guiding individuals toward prosperity and triumph by
+                        harnessing
+                        ancient wisdom and spiritual enlightenment.</p>
+
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Shop Collections</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Recent Info -->
+                <div class="footer-col">
+                    <h4>Recent Articles</h4>
+                    <div class="footer-recent-post">
+                        <img src="images/temple_sketch.png" alt="Palani" class="footer-post-img">
+                        <div class="footer-post-info">
+                            <a href="index.html">The Divine Spear of Palani Hills</a>
+                            <span>Jan 24, 2026</span>
+                        </div>
+                    </div>
+                    <div class="footer-recent-post">
+                        <img src="images/sage_bogar.jpg" alt="Bogar" class="footer-post-img">
+                        <div class="footer-post-info">
+                            <a href="index.html">The Alchemical Secrets of Bogar</a>
+                            <span>Jan 20, 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 4: Contact & Newsletter -->
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <div class="footer-contact-item">
+                        <div class="footer-icon-circle">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <span>Palani, Tamil Nadu,<br>India - 624601</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <div class="footer-icon-circle">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <span>contact@bogarpeedam.com</span>
+                    </div>
+                    <!-- New item to fill gap -->
+                    <div class="footer-contact-item">
+                        <div class="footer-icon-circle">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <span>+91 98765 43210</span>
+                    </div>
+
+                    <h4 style="font-size: 18px; margin-top: 30px; margin-bottom: 20px; display: none;">Follow Us
+                    </h4>
+                    <!-- Social links moved to bottom bar -->
+                </div>
+            </div>
+
+            <div class="bottom-bar">
+                <div class="footer-bottom-links">
+                    <a href="index.html">Shipping</a>
+                    <a href="index.html">Terms of Service</a>
+                </div>
+                <p style="position: absolute; left: 50%; transform: translateX(-50%); width: max-content; margin: 0;">
+                    &copy; 2026 Bogar Siddha Peedam. All Rights Reserved.</p>
+                <div class="social-links">
+                    <a href="index.html"><i class="fab fa-facebook-f"></i></a>
+                    <a href="index.html"><i class="fab fa-instagram"></i></a>
+                    <a href="index.html"><i class="fab fa-youtube"></i></a>
+                    <a href="index.html"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        </div>
+</footer>
+
+    <!-- Floating Contact Widgets -->
+    <div class="floating-contact-widgets">
+        <a href="https://wa.me/919999999999" class="contact-widget whatsapp" target="_blank" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919999999999" class="contact-widget phone" title="Call Us">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        const products = {
+            murugan: {
+                title: "Navapasanam Lord Murugan Statue",
+                category: "Sacred Statues",
+                priceCurrent: "₹150,000.00",
+                priceOld: "₹165,000.00",
+                priceTax: "(Incl of all taxes)",
+                description: "A rare Navapasanam statue crafted using nine purified minerals. Each piece is consecrated with traditional rituals, intended for spiritual protection, healing presence, and temple grade reverence in your home or shrine.",
+                images: [
+                    { src: "images/Navapashanam_Murugan_High.png", alt: "Navapasanam Lord Murugan Statue Front" },
+                    { src: "images/Navapashanam_Murugan_Side_A.png", alt: "Navapasanam Lord Murugan Statue Side A" },
+                    { src: "images/Navapashanam_Murugan_Side_B.png", alt: "Navapasanam Lord Murugan Statue Side B" }
+                ],
+                features: [
+                    { icon: "fas fa-hand-sparkles", label: "Handcrafted" },
+                    { icon: "fas fa-gem", label: "9 Pashanam Purity" },
+                    { icon: "fas fa-shield-alt", label: "Temple Grade" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapasanam (9 purified minerals)" },
+                    { label: "Estimated Weight", value: "250 grams (approx)" },
+                    { label: "Height", value: "6.5 inches" },
+                    { label: "Origin", value: "Palani, Tamil Nadu" },
+                    { label: "Consecration", value: "Vedic purification and energizing ritual" },
+                    { label: "Package", value: "Luxury secure packing with certificate" }
+                ],
+                note: "Each statue is crafted in limited quantities. Variations in finish and tone are part of the authentic handmade process."
+            },
+            shivlingam: {
+                title: "Navapashanam Shivlingam",
+                category: "Sacred Artifacts",
+                priceCurrent: "₹6,000.00",
+                priceOld: "",
+                priceTax: "(Inclusive of all taxes)",
+                description: "A divine manifestation created through the ancient alchemical science of Siddha Bogar. This Shivlingam represents the synthesis of cosmic energy and earthly detoxification, formulated with nine sacred Pashanams to safeguard your dwelling and spiritual health.",
+                images: [
+                    { src: "images/Navapashanam_Shivlingam_New_Side1.png", alt: "Navapashanam Shivlingam Side 1" },
+                    { src: "images/Navapashanam_Shivlingam_New_Side2.png", alt: "Navapashanam Shivlingam Side 2" }
+                ],
+                features: [
+                    { icon: "fas fa-seedling", label: "Sacred Rituals" },
+                    { icon: "fas fa-gem", label: "9 Pashanam Blend" },
+                    { icon: "fas fa-shield-alt", label: "Protective Energy" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapashanam (9 sacred minerals)" },
+                    { label: "Approx Weight", value: "150 - 200 grams" },
+                    { label: "Height", value: "3.5 inches" },
+                    { label: "Origin", value: "Palani, Tamil Nadu" },
+                    { label: "Consecration", value: "Traditional energizing ritual" },
+                    { label: "Package", value: "Secure packing with certificate" }
+                ],
+                note: "Natural variations are part of the sacred crafting process."
+            },
+            beads: {
+                title: "Navapashanam Beads",
+                category: "Accessories",
+                priceCurrent: "₹4,999.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "A powerful spiritual bead created by Siddhar Bogar. Crafted as a wearable source of healing, clarity, and protection.",
+                images: [
+                    { src: "images/navapashanam_bead_v2.png", alt: "Navapashanam Beads" },
+                    { src: "images/Navapashanam Beads2.png", alt: "Navapashanam Beads Side" }
+                ],
+                features: [
+                    { icon: "fas fa-hand-sparkles", label: "Handcrafted" },
+                    { icon: "fas fa-gem", label: "Sacred Blend" },
+                    { icon: "fas fa-heart", label: "Daily Wear" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapashanam blend" },
+                    { label: "Approx Weight", value: "4 grams (approx)" },
+                    { label: "Use", value: "Wearable spiritual protection" },
+                    { label: "Origin", value: "Palani, Tamil Nadu" },
+                    { label: "Package", value: "Luxury secure packing" }
+                ],
+                note: "Small tonal differences may occur due to handmade creation."
+            },
+            locket: {
+                title: "Navapasanam Locket",
+                category: "Accessories",
+                priceCurrent: "₹4,999.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "A sacred Navapasanam locket crafted for daily wear, believed to radiate protective and calming energy.",
+                images: [
+                    { src: "images/navapashanam_bead_v2.png", alt: "Navapasanam Locket" }
+                ],
+                features: [
+                    { icon: "fas fa-hand-sparkles", label: "Handcrafted" },
+                    { icon: "fas fa-gem", label: "Sacred Blend" },
+                    { icon: "fas fa-heart", label: "Daily Wear" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapasanam blend" },
+                    { label: "Approx Weight", value: "4 grams (approx)" },
+                    { label: "Use", value: "Wearable spiritual protection" },
+                    { label: "Origin", value: "Palani, Tamil Nadu" },
+                    { label: "Package", value: "Luxury secure packing" }
+                ],
+                note: "Handmade variations in texture and tone are natural."
+            },
+            chain: {
+                title: "Sacred Chain",
+                category: "Jewelry",
+                priceCurrent: "₹60,000.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "Elegant and spiritual sacred chain, perfect for daily wear or pairing with your Navapashanam locket.",
+                images: [
+                    { src: "images/Navapashanam_Chain.png", alt: "Navapashanam Chain" }
+                ],
+                features: [
+                    { icon: "fas fa-feather-alt", label: "Lightweight" },
+                    { icon: "fas fa-shield-alt", label: "Protected Finish" },
+                    { icon: "fas fa-link", label: "Daily Wear" }
+                ],
+                specs: [
+                    { label: "Material", value: "Premium sacred alloy" },
+                    { label: "Finish", value: "Temple-grade polish" },
+                    { label: "Use", value: "Everyday spiritual jewelry" },
+                    { label: "Package", value: "Secure packing" }
+                ],
+                note: "Finish may slightly vary due to artisan crafting."
+            },
+            bracelet: {
+                title: "Navapashanam Bracelet",
+                category: "Jewelry",
+                priceCurrent: "₹12,000.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "A sacred jewelry piece composed of nine medicinal gems and herbs. An ancient alchemical formula for spiritual protection.",
+                images: [
+                    { src: "images/navapashanam_bracelet_v2.png", alt: "Navapashanam Bracelet" }
+                ],
+                features: [
+                    { icon: "fas fa-hand-sparkles", label: "Handcrafted" },
+                    { icon: "fas fa-gem", label: "9 Sacred Elements" },
+                    { icon: "fas fa-heart", label: "Daily Blessings" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapashanam blend" },
+                    { label: "Fit", value: "Comfortable wrist fit" },
+                    { label: "Use", value: "Spiritual protection" },
+                    { label: "Package", value: "Luxury secure packing" }
+                ],
+                note: "Natural variations in texture are expected."
+            },
+            ring: {
+                title: "Navapashanam Ring - 10gm",
+                category: "Jewelry",
+                priceCurrent: "₹6,000.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "Handcrafted from nine herbs and minerals. A powerful alchemical concoction for spiritual and health benefits.",
+                images: [
+                    { src: "images/navapashanam_ring_new.png", alt: "Navapashanam Ring" }
+                ],
+                features: [
+                    { icon: "fas fa-gem", label: "Sacred Blend" },
+                    { icon: "fas fa-hand-sparkles", label: "Handcrafted" },
+                    { icon: "fas fa-star", label: "Premium Finish" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapashanam blend" },
+                    { label: "Weight", value: "10 grams (approx)" },
+                    { label: "Use", value: "Spiritual and wellness benefits" },
+                    { label: "Package", value: "Secure packing" }
+                ],
+                note: "Slight variations are part of the handmade process."
+            },
+            pyramid: {
+                title: "Navapashanam Pyramid",
+                category: "Spiritual",
+                priceCurrent: "₹12,000.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "A sacred geometrical pyramid crafted from Navapashanam. Channels cosmic energy for meditation, healing, and Vastu correction.",
+                images: [
+                    { src: "images/navapashanam_pyramid_v2.png", alt: "Navapashanam Pyramid" }
+                ],
+                features: [
+                    { icon: "fas fa-sun", label: "Energy Focused" },
+                    { icon: "fas fa-gem", label: "Sacred Blend" },
+                    { icon: "fas fa-compass", label: "Vastu Support" }
+                ],
+                specs: [
+                    { label: "Material", value: "Navapashanam blend" },
+                    { label: "Use", value: "Meditation and Vastu" },
+                    { label: "Origin", value: "Palani, Tamil Nadu" },
+                    { label: "Package", value: "Secure packing" }
+                ],
+                note: "Crafted in limited batches."
+            },
+            parad: {
+                title: "Parad Shivlingam",
+                category: "Statues",
+                priceCurrent: "₹15,000.00",
+                priceOld: "",
+                priceTax: "(Incl of all taxes)",
+                description: "Pure mercury (Parad) Shivlingam, solidified through ancient alchemical processes. Bestows health, wealth, and spiritual growth.",
+                images: [
+                    { src: "images/shivlingam_silver.png", alt: "Parad Shivlingam" }
+                ],
+                features: [
+                    { icon: "fas fa-gem", label: "Pure Parad" },
+                    { icon: "fas fa-shield-alt", label: "Energy Shield" },
+                    { icon: "fas fa-om", label: "Spiritual Growth" }
+                ],
+                specs: [
+                    { label: "Material", value: "Pure Parad (Mercury)" },
+                    { label: "Use", value: "Spiritual well-being" },
+                    { label: "Origin", value: "Traditional alchemy" },
+                    { label: "Package", value: "Luxury secure packing" }
+                ],
+                note: "Handle with care and devotion."
+            }
+        };
+
+        const mainImg = document.getElementById("mainImg");
+        const thumbGrid = document.getElementById("thumbnailGrid");
+        const thumbDots = document.getElementById("thumbDots");
+        const categoryTag = document.getElementById("categoryTag");
+        const productTitle = document.getElementById("productTitle");
+        const priceCurrent = document.getElementById("priceCurrent");
+        const priceOld = document.getElementById("priceOld");
+        const priceTax = document.getElementById("priceTax");
+        const shortDescription = document.getElementById("shortDescription");
+        const featureStrip = document.getElementById("featureStrip");
+        const descSubtitle = document.getElementById("descSubtitle");
+        const descTable = document.getElementById("descTable");
+        const descNote = document.getElementById("descNote");
+
+        function setActiveThumb(index) {
+            const thumbItems = thumbGrid.querySelectorAll(".thumb-item");
+            const dots = thumbDots.querySelectorAll(".dot");
+            thumbItems.forEach(item => item.classList.remove("active"));
+            dots.forEach(dot => dot.classList.remove("active"));
+            if (thumbItems[index]) {
+                thumbItems[index].classList.add("active");
+            }
+            if (dots[index]) {
+                dots[index].classList.add("active");
+            }
+        }
+
+        function renderGallery(images) {
+            thumbGrid.innerHTML = "";
+            thumbDots.innerHTML = "";
+            images.forEach((image, index) => {
+                const thumb = document.createElement("div");
+                thumb.className = "thumb-item" + (index === 0 ? " active" : "");
+                thumb.setAttribute("data-src", image.src);
+
+                const img = document.createElement("img");
+                img.src = image.src;
+                img.alt = image.alt;
+                thumb.appendChild(img);
+
+                thumb.addEventListener("click", () => {
+                    mainImg.src = image.src;
+                    mainImg.alt = image.alt;
+                    setActiveThumb(index);
+                });
+
+                thumbGrid.appendChild(thumb);
+
+                const dot = document.createElement("span");
+                dot.className = "dot" + (index === 0 ? " active" : "");
+                dot.addEventListener("click", () => {
+                    mainImg.src = image.src;
+                    mainImg.alt = image.alt;
+                    setActiveThumb(index);
+                });
+                thumbDots.appendChild(dot);
+            });
+        }
+
+        function renderFeatures(features) {
+            featureStrip.innerHTML = "";
+            features.forEach(feature => {
+                const item = document.createElement("div");
+                item.className = "feature-item";
+                item.innerHTML = `<i class="${feature.icon}"></i><span>${feature.label}</span>`;
+                featureStrip.appendChild(item);
+            });
+        }
+
+        function renderSpecs(specs) {
+            descTable.innerHTML = "";
+            specs.forEach(spec => {
+                const row = document.createElement("div");
+                row.className = "desc-row";
+                row.innerHTML = `<span class="desc-label">${spec.label}</span><span class="desc-value">${spec.value}</span>`;
+                descTable.appendChild(row);
+            });
+        }
+
+        function renderProduct(key) {
+            const product = products[key] || products.murugan;
+            document.title = `${product.title} | Bogar Siddha Peedam`;
+            categoryTag.textContent = product.category;
+            productTitle.textContent = product.title;
+            priceCurrent.textContent = product.priceCurrent;
+            priceTax.textContent = product.priceTax;
+            shortDescription.textContent = product.description;
+            descSubtitle.textContent = `Detailed specifications for the ${product.title}`;
+            descNote.textContent = product.note;
+
+            if (product.priceOld) {
+                priceOld.textContent = product.priceOld;
+                priceOld.style.display = "inline";
+            } else {
+                priceOld.style.display = "none";
+            }
+
+            mainImg.src = product.images[0].src;
+            mainImg.alt = product.images[0].alt;
+
+            renderGallery(product.images);
+            renderFeatures(product.features);
+            renderSpecs(product.specs);
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        const itemKey = params.get("item") || (window.location.hash ? window.location.hash.replace("#", "") : null);
+        renderProduct(itemKey);
+
+        // Qty Spinner
+        document.querySelector(".plus").addEventListener("click", () => {
+            let input = document.querySelector(".qty-input");
+            input.value = parseInt(input.value) + 1;
+        });
+
+        document.querySelector(".minus").addEventListener("click", () => {
+            let input = document.querySelector(".qty-input");
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        });
+    </script>
+</body>
+
+</html>
+
+
+

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bogar Siddha Peedam</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/benefits.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="floating-nav">
+            <div class="nav-card-content">
+                <div class="nav-left">
+                    <a href="./" class="logo">
+                        <img src="images/logo_final.png" alt="Bogar Siddha Peedam">
+                    </a>
+                </div>
+                <div class="nav-center">
+                    <ul class="nav-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="shop.html">Shop Collections</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li class="active"><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <a href="index.html" style="color: var(--primary-color); font-size: 20px;"><i
+                            class="fas fa-shopping-cart"></i></a>
+                    <button class="nav-btn btn-signin">Sign In</button>
+                    <button class="nav-btn btn-login">Log In</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title / Hero -->
+    <section class="hero-small"
+        style="background-image: url('images/shop-bg.png'); background-size: cover; background-position: center; height: 350px; display: flex; align-items: center; justify-content: center; position: relative;">
+        <div
+            style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.2) 100%);">
+        </div>
+
+        <div class="container" style="position: relative; z-index: 2; text-align: center;">
+            <h1 style="color: #fff; font-size: 48px; font-weight: 700; text-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+                Contact Us</h1>
+            <p style="color: #eee; font-size: 18px; margin-top: 10px;">We are here to guide your spiritual journey</p>
+        </div>
+    </section>
+
+    <style>
+        .contact-card {
+            background: #f7f7f7;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-6px);
+            background: #fff;
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .contact-card .icon-wrap {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #fff;
+            margin: 0 auto 16px;
+            display: grid;
+            place-items: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+        }
+
+        .contact-card:hover .icon-wrap {
+            transform: scale(1.08);
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+        }
+
+        @media (max-width: 900px) {
+            .contact-card-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+
+    <!-- Contact Section -->
+    <section style="padding: 90px 0; background: #fff;">
+        <div class="container">
+            <div class="section-header">
+                <div class="premium-header-wrapper">
+                    <span class="title-decoration-line left"></span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <span class="title-decoration-line right"></span>
+                </div>
+                <p class="section-subtitle">Connect with us for guidance, orders, and spiritual support</p>
+            </div>
+
+            <div class="contact-card-grid"
+                style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 40px;">
+                <div class="contact-card">
+                    <div class="icon-wrap">
+                        <i class="fas fa-map-marker-alt" style="color: var(--primary-color); font-size: 22px;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">Visit Us</h4>
+                    <p style="color: #777;">Palani, Tamil Nadu<br>India - 624601</p>
+                </div>
+                <div class="contact-card">
+                    <div class="icon-wrap">
+                        <i class="fas fa-phone-alt" style="color: var(--primary-color); font-size: 22px;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">Call Us</h4>
+                    <p style="color: #777;">+91 98765 43210<br>+91 91234 56789</p>
+                </div>
+                <div class="contact-card">
+                    <div class="icon-wrap">
+                        <i class="fas fa-envelope" style="color: var(--primary-color); font-size: 22px;"></i>
+                    </div>
+                    <h4 style="margin-bottom: 8px;">Email Us</h4>
+                    <p style="color: #777;">contact@bogarpeedam.com<br>support@bogarpeedam.com</p>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 30px;">
+                <div style="background: #faf7fb; padding: 40px; border-radius: 16px;">
+                    <h3 style="margin-bottom: 20px;">Send a Message</h3>
+                    <form>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px;">
+                            <input type="text" placeholder="Your Name"
+                                style="padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; outline: none;">
+                            <input type="email" placeholder="Email Address"
+                                style="padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; outline: none;">
+                        </div>
+                        <input type="text" placeholder="Subject"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; outline: none; margin-bottom: 16px;">
+                        <textarea rows="5" placeholder="Your Message"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid #ddd; border-radius: 8px; outline: none; margin-bottom: 20px;"></textarea>
+                        <button class="premium-add-btn" type="submit" style="width: auto; padding: 12px 32px;">Send
+                            Message</button>
+                    </form>
+                </div>
+                <div style="background: #111; color: #fff; padding: 40px; border-radius: 16px;">
+                    <h3 style="margin-bottom: 20px;">Hours & Guidance</h3>
+                    <p style="color: #ddd; margin-bottom: 16px;">We offer spiritual support and product guidance during
+                        the hours below.</p>
+                    <div
+                        style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #222;">
+                        <span>Mon - Fri</span>
+                        <span>09:00 AM - 06:00 PM</span>
+                    </div>
+                    <div
+                        style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #222;">
+                        <span>Saturday</span>
+                        <span>10:00 AM - 04:00 PM</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding: 10px 0;">
+                        <span>Sunday</span>
+                        <span>Closed</span>
+                    </div>
+                    <div style="margin-top: 24px;">
+                        <p style="color: #ddd; margin-bottom: 12px;">WhatsApp us for quick responses:</p>
+                        <a href="https://wa.me/919999999999" style="color: #fff; font-weight: 700;">+91 98765 43210</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer style="background-image: url('images/footer-bg.png'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);"></div>
+        <div style="position: relative; z-index: 2;">
+            <div class="container">
+                <div class="footer-columns">
+                    <div class="footer-col">
+                        <a href="./" class="logo" style="display: block; margin-bottom: 25px;">
+                            <img src="images/logo_final.png" alt="Bogar Siddha Peedam" style="height: 100px;">
+                        </a>
+                        <p>Bogar Siddha Peedam is dedicated to guiding individuals toward prosperity and triumph by
+                            harnessing
+                            ancient wisdom and spiritual enlightenment.</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="./">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="shop.html">Shop Collections</a></li>
+                            <li><a href="blog.html">Blogs</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Recent Articles</h4>
+                        <div class="footer-recent-post">
+                            <img src="images/temple_sketch.png" alt="Palani" class="footer-post-img">
+                            <div class="footer-post-info">
+                                <a href="index.html">The Divine Spear of Palani Hills</a>
+                                <span>Dec 3, 2024</span>
+                            </div>
+                        </div>
+                        <div class="footer-recent-post">
+                            <img src="images/sage_bogar.jpg" alt="Bogar" class="footer-post-img">
+                            <div class="footer-post-info">
+                                <a href="index.html">The Story of Navapashanam</a>
+                                <span>Mar 16, 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact Us</h4>
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <span>Palani, Tamil Nadu,<br>India - 624601</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span>contact@bogarpeedam.com</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <span>+91 98765 43210</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-bar">
+                    <div class="footer-bottom-links">
+                        <a href="index.html">Shipping</a>
+                        <a href="index.html">Terms of Service</a>
+                    </div>
+                    <p
+                        style="position: absolute; left: 50%; transform: translateX(-50%); width: max-content; margin: 0;">
+                        &copy; 2026 Bogar Siddha Peedam. All Rights Reserved.</p>
+                    <div class="social-links">
+                        <a href="index.html"><i class="fab fa-facebook-f"></i></a>
+                        <a href="index.html"><i class="fab fa-instagram"></i></a>
+                        <a href="index.html"><i class="fab fa-youtube"></i></a>
+                        <a href="index.html"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Widgets -->
+    <div class="floating-contact-widgets">
+        <a href="https://wa.me/919999999999" class="contact-widget whatsapp" target="_blank" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919999999999" class="contact-widget phone" title="Call Us">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

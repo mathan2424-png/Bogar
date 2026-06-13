@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Collections | Bogar Siddha Peedam</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/premium_products.css">
+    <link rel="stylesheet" href="css/process.css">
+    <link rel="stylesheet" href="css/benefits.css">
+    <link rel="stylesheet" href="css/why-choose.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="floating-nav">
+            <!-- Inner Content Card -->
+            <div class="nav-card-content">
+                <!-- Left: Logo & Search -->
+                <div class="nav-left">
+                    <a href="./" class="logo">
+                        <img src="images/logo_final.png" alt="Bogar Siddha Peedam">
+                    </a>
+                </div>
+
+                <!-- Center: Navigation Links -->
+                <div class="nav-center">
+                    <ul class="nav-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about.html">About us</a></li>
+                        <li class="active"><a href="shop.html">Shop Collections</a></li>
+                        <li><a href="blog.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Right: Actions -->
+                <div class="nav-right">
+                    <a href="index.html" style="color: var(--primary-color); font-size: 20px;"><i
+                            class="fas fa-shopping-cart"></i></a>
+                    <button class="nav-btn btn-signin">Sign In</button>
+                    <button class="nav-btn btn-login">Log In</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title / Hero -->
+    <section class="hero-small"
+        style="background-image: url('images/shop-bg.png'); background-size: cover; background-position: center; height: 350px; display: flex; align-items: center; justify-content: center; position: relative;">
+        <!-- Overlay -->
+        <div
+            style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.1) 100%);">
+        </div>
+
+        <div class="container" style="position: relative; z-index: 2; text-align: center;">
+            <h1 style="color: #fff; font-size: 48px; font-weight: 700; text-shadow: 0 4px 10px rgba(0,0,0,0.3);">Shop
+                Collections</h1>
+            <p style="color: #eee; font-size: 18px; margin-top: 10px;">Discover the Divine Energy of Navapashanam</p>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section style="padding: 80px 0; background-color: #f9f9f9;">
+        <div class="container">
+            <!-- Filter / Sort Bar (Simplified) -->
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; border-bottom: 1px solid #ddd; padding-bottom: 20px;">
+                <p style="margin: 0; color: #666;">Showing all 8 results</p>
+                <div class="sorting-wrapper">
+                    <select class="sort-dropdown" id="sortSelect">
+                        <option value="default">Default Sorting</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                    <i class="fas fa-chevron-down sort-icon"></i>
+                </div>
+            </div>
+
+            <style>
+                /* Premium Sorting Animation & Style */
+                .sorting-wrapper {
+                    position: relative;
+                    display: inline-block;
+                    animation: slideInRight 0.8s ease-out;
+                }
+
+                .sort-dropdown {
+                    appearance: none;
+                    -webkit-appearance: none;
+                    background: #fff;
+                    border: 1px solid #ddd;
+                    padding: 10px 40px 10px 20px;
+                    border-radius: 30px;
+                    font-size: 14px;
+                    font-weight: 600;
+                    color: #333;
+                    cursor: pointer;
+                    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                    outline: none;
+                    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+                }
+
+                .sort-dropdown:hover {
+                    border-color: var(--primary-color);
+                    box-shadow: 0 5px 15px rgba(194, 24, 91, 0.1);
+                    transform: translateY(-2px);
+                }
+
+                .sort-dropdown:focus {
+                    border-color: var(--primary-color);
+                    box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.2);
+                }
+
+                .sort-icon {
+                    position: absolute;
+                    right: 18px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    color: var(--primary-color);
+                    pointer-events: none;
+                    font-size: 12px;
+                    transition: transform 0.3s ease;
+                }
+
+                .sort-dropdown:focus+.sort-icon {
+                    transform: translateY(-50%) rotate(180deg);
+                }
+
+                /* Keyframe Animations */
+                @keyframes slideInRight {
+                    from {
+                        opacity: 0;
+                        transform: translateX(30px);
+                    }
+
+                    to {
+                        opacity: 1;
+                        transform: translateX(0);
+                    }
+                }
+
+                @keyframes fadeInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+
+                /* Staggered Grid Animation */
+                .shop-product-grid .premium-product-card {
+                    opacity: 0;
+                    animation: fadeInUp 0.6s ease-out forwards;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(1) {
+                    animation-delay: 0.1s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(2) {
+                    animation-delay: 0.2s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(3) {
+                    animation-delay: 0.3s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(4) {
+                    animation-delay: 0.4s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(5) {
+                    animation-delay: 0.5s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(6) {
+                    animation-delay: 0.6s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(7) {
+                    animation-delay: 0.7s;
+                }
+
+                .shop-product-grid .premium-product-card:nth-child(8) {
+                    animation-delay: 0.8s;
+                }
+
+                /* Reference-Inspired Shop Grid Overrides */
+                .shop-product-grid {
+                    display: grid;
+                    grid-template-columns: repeat(4, 1fr);
+                    gap: 20px;
+                }
+
+                @media (max-width: 1100px) {
+                    .shop-product-grid {
+                        grid-template-columns: repeat(3, 1fr);
+                    }
+                }
+
+                @media (max-width: 768px) {
+                    .shop-product-grid {
+                        grid-template-columns: repeat(2, 1fr);
+                    }
+                }
+
+                @media (max-width: 480px) {
+                    .shop-product-grid {
+                        grid-template-columns: 1fr;
+                    }
+                }
+
+                .shop-product-grid .premium-product-card {
+                    min-width: 0 !important;
+                    flex-direction: column !important;
+                    height: 100% !important;
+                    min-height: 0 !important;
+                    box-shadow: none !important;
+                    border: none !important;
+                    background: #f1f1f1 !important;
+                    /* Light grey background like reference */
+                    padding: 0 !important;
+                    border-radius: 4px !important;
+                    transition: transform 0.3s ease;
+                }
+
+                .shop-product-grid .premium-product-card:hover {
+                    transform: translateY(-5px);
+                    background: #ebebeb !important;
+                }
+
+                .shop-product-grid .premium-img-box {
+                    width: 100% !important;
+                    height: 250px !important;
+                    background: transparent !important;
+                    position: relative !important;
+                    overflow: hidden !important;
+                    margin-bottom: 0 !important;
+                }
+
+                .shop-product-grid .premium-img-box img {
+                    padding: 40px !important;
+                    /* Image breathing room */
+                    object-fit: contain !important;
+                }
+
+                .shop-product-grid .premium-card-content {
+                    width: 100% !important;
+                    padding: 20px !important;
+                    text-align: center !important;
+                    /* Centered content like reference */
+                    display: flex !important;
+                    flex-direction: column !important;
+                    align-items: center !important;
+                    background: transparent !important;
+                }
+
+                .shop-product-grid .premium-category {
+                    display: block !important;
+                    font-size: 10px !important;
+                    color: #888 !important;
+                    text-transform: uppercase !important;
+                    letter-spacing: 1px !important;
+                    margin-bottom: 8px !important;
+                    font-weight: 600 !important;
+                }
+
+                .shop-product-grid .premium-title {
+                    font-size: 15px !important;
+                    font-weight: 700 !important;
+                    color: #222 !important;
+                    margin-bottom: 8px !important;
+                    font-family: 'Poppins', sans-serif !important;
+                    text-transform: uppercase !important;
+                    letter-spacing: 0.5px !important;
+                }
+
+                .shop-product-grid .premium-desc {
+                    display: none;
+                }
+
+                .shop-product-grid .premium-price-row {
+                    display: flex;
+                    flex-direction: row !important;
+                    justify-content: center !important;
+                    gap: 10px;
+                    margin-bottom: 20px !important;
+                }
+
+                .shop-product-grid .current-price {
+                    font-size: 16px !important;
+                    color: #111 !important;
+                    font-weight: 700 !important;
+                }
+
+                /* BUY NOW Button - Light Beige like reference */
+                .shop-product-grid .premium-add-btn {
+                    width: 100% !important;
+                    background-color: #f1dabf !important;
+                    /* Soft beige button */
+                    color: #333 !important;
+                    border: none !important;
+                    border-radius: 2px !important;
+                    padding: 10px 0 !important;
+                    font-size: 12px !important;
+                    font-weight: 700 !important;
+                    letter-spacing: 1px !important;
+                    text-transform: uppercase !important;
+                    box-shadow: none !important;
+                }
+
+                .shop-product-grid .premium-add-btn:hover {
+                    background-color: #e6c9a8 !important;
+                    transform: none !important;
+                }
+
+                .shop-product-grid .premium-badge {
+                    top: 15px !important;
+                    left: 15px !important;
+                    background: #333 !important;
+                    /* Black badge */
+                    font-size: 10px !important;
+                    padding: 5px 12px !important;
+                }
+
+                .shop-product-grid .wishlist-btn {
+                    top: 15px !important;
+                    right: 15px !important;
+                    background: transparent !important;
+                    border: none !important;
+                    box-shadow: none !important;
+                    color: #aaa;
+                    transition: all 0.3s ease;
+                }
+
+                .shop-product-grid .wishlist-btn:hover {
+                    color: #ff4757 !important;
+                }
+
+                .shop-product-grid .premium-product-card:hover {
+                    transform: translateY(-5px) !important;
+                    background: #ebebeb !important;
+                }
+            </style>
+
+            <!-- Product Grid -->
+            <!-- Using grid layout for cards -->
+            <div class="shop-product-grid">
+
+
+
+                <!-- Card 1: Murugan Statue -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/Navapashanam_Murugan_High.png"
+                                    alt="Navapasanam Murugan Statue Front"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Statues</div>
+                            <h3 class="premium-title"><a href="product-detail.html#murugan">Navapasanam Lord Murugan
+                                    Statue</a>
+                            </h3>
+                            <p class="premium-desc">A unique alchemical creation from nine poisons by Siddhar
+                                Bogar.
+                                Enshrined in Palani & Poombarai. (Rs. 600/gm).</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">150,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Shivlingam -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/Navapashanam_Shivlingam_New_Side1.png"
+                                    alt="Navapashanam Shivlingam"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Statues</div>
+                            <h3 class="premium-title"><a href="product-detail.html#shivlingam">Navapashanam
+                                    Shivlingam</a></h3>
+                            <p class="premium-desc">Highly fortunate to have in house or business. It can create
+                                wonder
+                                in life, remove planetary disturbances, and fulfill wishes.</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">6,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Locket -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="premium-badge">Trending</div>
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/navapashanam_bead_v2.png"
+                                    alt="Navapashanam Locket"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Accessories</div>
+                            <h3 class="premium-title"><a href="product-detail.html#locket">Navapasanam Locket</a></h3>
+                            <p class="premium-desc">A powerful spiritual healing bead created by Siddhar Bogar.
+                                A
+                                alchemical wonder combining nine powerful substances (Approx 4g).</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">4,999.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Chain -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/Navapashanam_Chain.png" alt="Sacred Chain"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Jewelry</div>
+                            <h3 class="premium-title"><a href="product-detail.html#chain">Sacred Chain</a></h3>
+                            <p class="premium-desc">Elegant and spiritual sacred chain, perfect for daily wear
+                                or
+                                pairing with your favorite Navapashanam locket.</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">₹60,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Bracelet -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/navapashanam_bracelet_v2.png"
+                                    alt="Navapashanam Bracelet"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Jewelry</div>
+                            <h3 class="premium-title"><a href="product-detail.html#bracelet">Navapashanam Bracelet</a>
+                            </h3>
+                            <p class="premium-desc">A sacred jewelry piece composed of nine medicinal
+                                gems/herbs. An
+                                ancient 5000-year-old alchemical formula for spiritual protection.</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">12,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Ring -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="premium-badge">Premium</div>
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/navapashanam_ring_v2.png"
+                                    alt="Navapashanam Ring">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Jewelry</div>
+                            <h3 class="premium-title"><a href="product-detail.html#ring">Navapashanam Ring - 10gm</a>
+                            </h3>
+                            <p class="premium-desc">Handcrafted from 9 herbs/minerals. A powerful alchemical
+                                concoction
+                                for spiritual and health benefits. (Rs. 600/gm).</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">6,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7: Pyramid -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/navapashanam_pyramid_v2.png"
+                                    alt="Navapashanam Pyramid"></div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Spiritual</div>
+                            <h3 class="premium-title"><a href="product-detail.html#pyramid">Navapashanam Pyramid</a>
+                            </h3>
+                            <p class="premium-desc">A sacred geometrical pyramid crafted from Navapashanam.
+                                Channels
+                                cosmic energy for meditation, healing, and Vastu correction.</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">12,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8: Parad Shivlingam -->
+                <div class="premium-product-card" style="width: 100%; height: auto; min-height: 500px;">
+                    <div class="premium-badge">New</div>
+                    <div class="wishlist-btn"><i class="far fa-heart"></i></div>
+                    <div class="premium-img-box">
+                        <div class="slider-container">
+                            <div class="slide active"><img src="images/shivlingam_silver.png" alt="Parad Shivlingam">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="premium-card-content">
+                        <div>
+                            <div class="premium-category">Statues</div>
+                            <h3 class="premium-title"><a href="product-detail.html#parad">Parad Shivlingam</a></h3>
+                            <p class="premium-desc">Pure mercury (Parad) Shivlingam, solidified through ancient
+                                alchemical processes. Bestows health, wealth, and spiritual growth.</p>
+                        </div>
+                        <div>
+                            <div class="premium-price-row">
+                                <span class="current-price">15,000.00</span>
+                            </div>
+                            <button class="premium-add-btn">BUY NOW</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer style="background-image: url('images/footer-bg.png'); background-size: cover; background-position: center; position: relative;">
+        <div style="position: absolute; inset: 0; background: rgba(0, 0, 0, 0.55);"></div>
+        <div style="position: relative; z-index: 2;">
+            <div class="container">
+                <div class="footer-columns">
+                    <!-- Col 1: Logo & About -->
+                    <div class="footer-col">
+                        <a href="./" class="logo" style="display: block; margin-bottom: 25px;">
+                            <img src="images/logo_final.png" alt="Bogar Siddha Peedam" style="height: 100px;">
+                        </a>
+                        <p>Bogar Siddha Peedam is dedicated to guiding individuals toward prosperity and triumph by
+                            harnessing
+                            ancient wisdom and spiritual enlightenment.</p>
+
+                    </div>
+
+                    <!-- Col 2: Quick Links -->
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="./">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="shop.html">Shop Collections</a></li>
+                            <li><a href="blog.html">Blogs</a></li>
+                            <li><a href="#">Return Policy</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Col 3: Recent Info -->
+                    <div class="footer-col">
+                        <h4>Recent Articles</h4>
+                        <div class="footer-recent-post">
+                            <img src="images/temple_sketch.png" alt="Palani" class="footer-post-img">
+                            <div class="footer-post-info">
+                                <a href="index.html">The Divine Spear of Palani Hills</a>
+                                <span>Jan 24, 2026</span>
+                            </div>
+                        </div>
+                        <div class="footer-recent-post">
+                            <img src="images/sage_bogar.jpg" alt="Bogar" class="footer-post-img">
+                            <div class="footer-post-info">
+                                <a href="index.html">The Alchemical Secrets of Bogar</a>
+                                <span>Jan 20, 2026</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Col 4: Contact & Newsletter -->
+                    <div class="footer-col">
+                        <h4>Contact Us</h4>
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <span>Palani, Tamil Nadu,<br>India - 624601</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span>contact@bogarpeedam.com</span>
+                        </div>
+                        <!-- New item to fill gap -->
+                        <div class="footer-contact-item">
+                            <div class="footer-icon-circle">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <span>+91 98765 43210</span>
+                        </div>
+
+                        <h4 style="font-size: 18px; margin-top: 30px; margin-bottom: 20px; display: none;">Follow Us
+                        </h4>
+                        <!-- Social links moved to bottom bar -->
+                    </div>
+                </div>
+
+                <div class="bottom-bar">
+                    <div class="footer-bottom-links">
+                        <a href="index.html">Shipping</a>
+                        <a href="index.html">Terms of Service</a>
+                    </div>
+                    <p
+                        style="position: absolute; left: 50%; transform: translateX(-50%); width: max-content; margin: 0;">
+                        &copy; 2026 Bogar Siddha Peedam. All Rights Reserved.</p>
+                    <div class="social-links">
+                        <a href="index.html"><i class="fab fa-facebook-f"></i></a>
+                        <a href="index.html"><i class="fab fa-instagram"></i></a>
+                        <a href="index.html"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Contact Widgets -->
+    <div class="floating-contact-widgets">
+        <a href="https://wa.me/919999999999" class="contact-widget whatsapp" target="_blank" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+919999999999" class="contact-widget phone" title="Call Us">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
